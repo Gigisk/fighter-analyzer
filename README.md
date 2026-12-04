@@ -2,6 +2,9 @@
 
 **Computer vision for UFC broadcasts.** One camera goes in. Tracked fighters, 3D bodies and fight statistics come out.
 
+▶ **[Watch the 35-second demo](https://www.linkedin.com/feed/update/urn:li:activity:7534681942190080000/)** (on LinkedIn): the
+broadcast turning into 3D, a camera move no broadcast camera could make, and a fight read as it happens.
+
 <p align="center">
   <img src="assets/best-moments.gif" width="600" alt="Pairs of 3D fighter bodies trading punches on a plain mat inside a cage: Blaydes vs Hokit from the broadcast camera's position and again with the camera moved, then Holloway vs Poirier, Nurmagomedov vs McGregor and Volkanovski vs Lopes" />
 </p>
@@ -9,6 +12,12 @@
 first is replayed with the camera moved to the side. The moments were picked by measurement (one live shot, both
 fighters fully in view, strikes thrown, the steadiest 3D in the final build), then checked frame by frame against the
 broadcast. Everything here is rendered by the project: the broadcast isn't shown, and the mat is drawn plain.</sub></p>
+
+<p align="center">
+  <img src="assets/camera-lift.gif" width="360" alt="Two 3D fighter bodies trading punches on a plain gridded mat; the camera starts where the broadcast camera stood, then cranes up and circles round to the far side of the fighters" />
+</p>
+<p align="center"><sub>With both fighters rebuilt in 3D, the camera can go anywhere. Blaydes vs Hokit: the shot starts at the broadcast
+camera's own position, then cranes up and round to the far side of the fighters, a view no broadcast camera had.</sub></p>
 
 ---
 
